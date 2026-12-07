@@ -1,45 +1,23 @@
-# Iván Sánchez Román
+# 👋 Ey, soy Iván (`@orlun`)
 
-**Industrial Electronics & Automation Engineering (UPV, Valencia)** · **PLCs · IIoT · Smart Factory · Embedded Systems**
+Estudiante de Electrónica Industrial y Automática en Valencia.
+Básicamente me dedico a convencer a trozos de silicio, PLCs y cables de que hagan lo que les digo *(a veces hasta me hacen caso)*.
 
-I work at the intersection of **OT (shop-floor automation)** and **IT (industrial connectivity & software)** — connecting PLCs, drives, sensors, and embedded hardware to reliable edge data pipelines.
+```c
+while (cafe > 0) {
+    cacharrear();
+    if (funciona_a_la_primera) {
+        sospechar_mucho();
+    }
+}
+```
 
----
+### 🛠️ Con qué suelo trastear
+- **Electrónica y cacharros:** PLCs, STM32, ESP32, osciloscopio en mano y olor a estaño.
+- **Código y redes:** C/C++, Python, Modbus, OPC UA, MQTT, Node-RED y Git (cuando no hay conflictos raros).
+- **Linux:** Uso **Arch Linux** en el portátil *(obligatorio mencionarlo por ley)* y tengo un servidor Ubuntu sin pantalla en casa aguantando mis experimentos por SSH.
 
-## Background & Highlights
-
-- **Q Robótica ATA Systems**: PLC programming across Siemens (TIA Portal), Omron (Sysmac Studio), and Beckhoff (TwinCAT) using IEC 61131-3 (LD, ST/SCL, GRAFCET), HMI design (Kinco/WinCC), on-site commissioning, GEMMA fault recovery, and cycle-time optimization.
-- **Rios Electricidad**: Industrial electrical control panels, REBT standards, and photovoltaic installations.
-- **2× 1st National OMRON Award**:
-  - *ECOSISTEMA 4.0* — Industry 4.0 smart production cell integrating drives, machine vision, safety, and telemetry.
-  - *AEROMIMETICS* — Automated wind tunnel built on Omron NX102 + MX2 VFD with automated test ramps and live data acquisition.
-- **UPV Engineering Teams**:
-  - **DAIDALONIC / MyoSense (TFG)**: Hardware Coordinator — redesigned EMG acquisition around ESP32-S3 + 24-bit SPI ADC (ADS1299) with real-time UDP telemetry and automated Python validation.
-  - **XTRA2**: Avionics Lead — hardware/bus integration (CAN, SPI, I2C) and verification.
-
----
-
-## Technical Stack
-
-| Domain | Technologies |
-|---|---|
-| **PLCs & Automation** | IEC 61131-3 (ST, LD, GRAFCET), CODESYS, GEMMA, TIA Portal, Sysmac Studio, TwinCAT, HMI (Kinco, WinCC), VFDs, AutoCAD Electrical |
-| **IIoT & Industrial Networks** | Modbus TCP/RTU, OPC UA, MQTT, Profinet, EtherCAT, EtherNet/IP, Node-RED |
-| **Software & Embedded** | Python, C/C++ (STM32F4, ESP32-S3, FreeRTOS), MATLAB/Simulink, Docker, Git/GitHub |
-| **Systems & Hardware** | Linux (Arch daily driver, headless Ubuntu Server via SSH/`systemd`), KiCad, EasyEDA Pro, CAN / SPI / I2C / UDP |
-
----
-
-## Featured Projects
-
-- **[iiot-plc-oee-gateway](https://github.com/orlun/iiot-plc-oee-gateway)** — Reference OT-to-IT Smart Factory architecture: IEC 61131-3 Structured Text (CODESYS 3.5) OEE & state-machine blocks, pure-Python Modbus TCP simulator & gateway, Node-RED flow, Docker Compose stack, and GitHub Actions CI.
-- **[Embotelladora_Info_II](https://github.com/orlun/Embotelladora_Info_II)** — Industrial Informatics II bottling-line automation & control project (UPV).
-- **[PID](https://github.com/orlun/PID)** — Control engineering PID tuning and MATLAB/Simulink system simulations.
-- **[ECG_INSTRUMENTACI-N](https://github.com/orlun/ECG_INSTRUMENTACI-N)** — Electronic instrumentation & analog/digital biomedical signal acquisition.
-
----
-
-## Connect
-
-- **Location:** Valencia, Spain
-- **Email:** ivan.sanchez.roman09@gmail.com
+### ⚡ Reglas de oro
+- Si una placa no echa humo al enchufarla, el día ya es un éxito.
+- Si una máquina se para un viernes a las 17:55, no he tocado nada.
+- Todo proyecto «rápido de un fin de semana» acaba teniendo 4 versiones y un cable puenteado a última hora.
