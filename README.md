@@ -1,12 +1,12 @@
-### iván
+### Iván
 
-programo plcs, pantallas y cacharros industriales en valencia.
-el 80% del tiempo consiste en demostrar que no es fallo de programa, sino un sensor suelto.
+Programo PLCs, sistemas embebidos y conectividad industrial (OT ↔ IT) desde Valencia.
+Si el autómata está en RUN y el LED sigue en verde, mejor no tocar nada.
 
 ```text
-|--[ xSeta_OK ]--[/ xSensor_Suelto ]--[/ xNadie_Toco_Nada ]--( yLinea_En_RUN )--|
+|--[ xSafety_OK ]--[/ xCable_Suelto ]--[/ xDeploy_En_Viernes ]--( yProduccion_OK )--|
 ```
 
-si aquí casi no hay repos públicos es porque los proyectos de máquina van en privado (y los personales aún se llaman `prueba_final_2_bueno`).
+La mayoría de mis proyectos de automatización y electrónica viven en repos privados, pero por aquí voy dejando herramientas y pruebas en IEC 61131-3, C/C++, Python y Linux.
 
-`iec 61131-3` · `ladder` · `st` · `modbus` · `opc ua` · `node-red` · `python` · `c/c++`
+`IEC 61131-3` · `ST / Ladder` · `Modbus` · `OPC UA` · `Node-RED` · `Python` · `C/C++` · `Linux`
