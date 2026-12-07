@@ -1,7 +1,12 @@
 ### iván
 
-de valencia. estudio electrónica industrial y automática y me paso el día entre plcs, placas, cables y servidores linux.
+programo plcs, pantallas y cacharros industriales en valencia.
+el 80% del tiempo consiste en demostrar que no es fallo de programa, sino un sensor suelto.
 
-si aquí casi no hay repos públicos es porque están en privado o me dio pereza limpiarlos antes de subirlos.
+```text
+|--[ xSeta_OK ]--[/ xSensor_Suelto ]--[/ xNadie_Toco_Nada ]--( yLinea_En_RUN )--|
+```
 
-`c/c++` · `python` · `plcs` · `node-red` · `linux`
+si aquí casi no hay repos públicos es porque los proyectos de máquina van en privado (y los personales aún se llaman `prueba_final_2_bueno`).
+
+`iec 61131-3` · `ladder` · `st` · `modbus` · `opc ua` · `node-red` · `python` · `c/c++`
